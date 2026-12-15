@@ -1,8 +1,8 @@
-# debug-with-evidence
+# debug-evidence
 
-An Agent Skill: Debug with reproduction and evidence: one hypothesis, one change, prove the fix.
+An Agent Skill: Debug software and systems with reproduction and evidence instead of guessing. Use when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run.
 
-Part of the 14-skill kit built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
 
 ## Install: per AI, not one global process
 
@@ -11,9 +11,9 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
 
 ```bash
-npx skills add aruntito/debug-with-evidence -a claude-code
-npx skills add aruntito/debug-with-evidence -a codex
-npx skills add aruntito/debug-with-evidence -a cursor
+npx skills add aruntito/debug-evidence -a claude-code
+npx skills add aruntito/debug-evidence -a codex
+npx skills add aruntito/debug-evidence -a cursor
 ```
 
 Plain Markdown with YAML frontmatter, no dependencies.
@@ -26,4 +26,4 @@ This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the
 
 MIT. See [LICENSE](LICENSE).
 
-By [Arun Dharavath](https://github.com/aruntito), Founder & CEO of TITORA.
+Debug software and systems with reproduction and evidence instead of guessing. Use when something is broken, flaky, slow or behaving differently than expected, when a fix did not work, or when an AI proposes changing code it has not run. Covers: Reproduce first.** Get the failure to happen on demand, smallest; One hypothesis, one change.** State what you believe is wrong and; Read the actual error.** Full message, stack, logs and the code; Check what changed.** Recent commits, deploys, config, data and. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
